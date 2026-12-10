@@ -1,0 +1,112 @@
+{
+  "ticker": "AAPL",
+  "evaluation_date": "2025-06-30",
+  "analyst_team": [
+    "technical",
+    "fundamental",
+    "sentiment",
+    "news"
+  ],
+  "max_react_steps": 4,
+  "R_analysts": {
+    "R_tech": {
+      "stance": "Neutral",
+      "headline": "Neutral / Mixed",
+      "score": 0,
+      "key_points": [
+        "trend: Bearish: SMA50 below SMA200",
+        "price_vs_sma50: Above SMA50",
+        "macd: Bullish momentum (histogram > 0)",
+        "rsi: Neutral (RSI 56.8)",
+        "bollinger: Close inside bands"
+      ],
+      "data": {
+        "last_bar_used": "2025-06-30",
+        "indicators": {
+          "Close": 205.1699981689453,
+          "SMA50": 202.8402001953125,
+          "SMA200": 223.25874992370606,
+          "EMA12": 201.09905338896226,
+          "EMA26": 201.41360077004157,
+          "MACD": -0.3145473810793078,
+          "MACD_Signal": -1.021510280601009,
+          "MACD_Hist": 0.7069628995217012,
+          "RSI14": 56.8068874034167,
+          "SMA20": 200.65699996948243,
+          "Upper_BB": 205.56615998305247,
+          "Lower_BB": 195.74783995591238,
+          "ATR14": 4.469357351034145
+        }
+      }
+    },
+    "R_fund": null,
+    "R_sent": {
+      "stance": "Bullish",
+      "headline": "P_score +0.28 (Bullish)",
+      "score": 0.2819,
+      "key_points": [
+        "6 of 12 posts kept after spam / relevance screening",
+        "3 bullish, 2 bearish, 1 neutral",
+        "WARNING: no live posts were available, so Algorithm 3 used its SYNTHETIC fallback stream. Supply real posts with --social-csv before presenting this as real sentiment."
+      ],
+      "data": {
+        "synthetic_stream": true,
+        "raw_posts_count": 12,
+        "validated_posts_count": 6,
+        "discarded_spam_or_irrelevant": 6,
+        "bullish_posts": 3,
+        "bearish_posts": 2,
+        "neutral_posts": 1,
+        "weighted_sum": 1.9645,
+        "total_weight": 6.9691,
+        "p_score": 0.2819,
+        "overall_bias": "Bullish"
+      }
+    },
+    "R_news": {
+      "stance": "Neutral",
+      "headline": "Mixed / Neutral",
+      "score": 0.2,
+      "key_points": [
+        "Macro regime: Dovish (easing)",
+        "Company articles: 0 (tone 0.0)",
+        "Sector articles: 0 (tone 0.0)"
+      ],
+      "data": {
+        "macro_regime": "Dovish (easing)",
+        "macro_metrics": {
+          "fed_funds": 4.33,
+          "fed_funds_change_6m": -0.3099999999999996,
+          "cpi_yoy": 2.3772651073680873,
+          "cpi_yoy_3m_ago": 2.8015834477613355,
+          "dgs10": 4.29,
+          "dgs10_change_3m": -0.08999999999999986,
+          "unemployment": 4.3,
+          "sahm_gap": 0.3333333333333335,
+          "real_gdp_growth_qoq_annualized": 0.1431117819876926,
+          "nominal_gdp_growth_yoy": 4.788590469184184,
+          "real_policy_rate": 1.9527348926319128
+        }
+      }
+    }
+  },
+  "consensus_view": "Mixed / no clear consensus",
+  "stance_votes": {
+    "Bullish": 1,
+    "Bearish": 0,
+    "Neutral": 2
+  },
+  "completed": [
+    "R_tech",
+    "R_sent",
+    "R_news"
+  ],
+  "failed": [
+    "R_fund"
+  ],
+  "timing": {
+    "wall_clock_seconds": 13.97,
+    "sum_of_branch_seconds": 22.02,
+    "mode": "parallel"
+  }
+}

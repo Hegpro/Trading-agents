@@ -1,0 +1,2 @@
+ticker,date,action,quantity,price,stop_loss,take_profit,order_value,reward_risk
+AAPL,2025-06-30,BUY,48,205.17,196.2226,220.8279,9848.16,1.75

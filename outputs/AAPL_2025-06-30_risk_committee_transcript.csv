@@ -1,0 +1,7 @@
+round,persona,proposed_gamma,argument
+1,AggressiveRiskAnalyst,0.998,[Round 1 Aggressive] BUY 48 sh of AAPL (9.8% equity) offers a 1:1.75 R:R bracket. Under-sizing alpha erodes portfolio Sharpe; recommend gamma=1.00.
+1,ConservativeRiskAnalyst,0.645,"[Round 1 Conservative] Flagging active drawdown (10.1%). Full notional ($9,848.16) risks compounding drawdown if stop-loss gaps; cap sizing at gamma=0.65."
+1,NeutralRiskAnalyst,0.804,[Round 1 Neutral] Balancing upside capture (gamma=1.00) against tail-risk limits (gamma=0.65): optimal Sharpe-adjusted scaling multiplier is gamma=0.80.
+2,AggressiveRiskAnalyst,0.987,[Round 2 Aggressive] BUY 48 sh of AAPL (9.8% equity) offers a 1:1.75 R:R bracket. Under-sizing alpha erodes portfolio Sharpe; recommend gamma=0.99.
+2,ConservativeRiskAnalyst,0.659,"[Round 2 Conservative] Flagging active drawdown (10.1%). Full notional ($9,848.16) risks compounding drawdown if stop-loss gaps; cap sizing at gamma=0.66."
+2,NeutralRiskAnalyst,0.807,[Round 2 Neutral] Balancing upside capture (gamma=0.99) against tail-risk limits (gamma=0.66): optimal Sharpe-adjusted scaling multiplier is gamma=0.81.

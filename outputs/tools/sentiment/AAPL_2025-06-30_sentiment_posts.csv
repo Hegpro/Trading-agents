@@ -1,0 +1,7 @@
+timestamp,source,author,text,upvotes,comments,relevance,polarity,engagement,decay,weight,weighted_polarity
+2025-06-24 04:00:20.832263942,Reddit/r/stocks,quant_trader99,$AAPL earnings beat expectations with strong margin expansion and bullish guidance.,163,50,1.0,0.9051,5.366,0.0915,0.4909,0.4443
+2025-06-24 05:17:10.251242265,Reddit/r/stocks,bear_fund,Short sellers increasing puts on $AAPL ahead of regulatory review.,97,49,1.0,-0.6214,4.9904,0.0932,0.4652,-0.289
+2025-06-24 23:32:31.441220519,StockTwits,alpha_hunter,$AAPL breakout above resistance! Buying calls for next week rally.,46,7,1.0,0.957,3.989,0.1216,0.4852,0.4644
+2025-06-25 15:11:00.964590193,StockTwits,flow_tracker,$AAPL institutional accumulation remains strong despite short-term volatility.,47,11,0.8,0.0,4.0775,0.1528,0.6231,0.0
+2025-06-28 12:30:57.420581874,StockTwits,chart_watcher,"$AAPL looking overvalued here, watching for potential pullback and profit taking.",39,13,0.8,-0.2234,3.9703,0.42,1.6676,-0.3726
+2025-06-29 05:00:50.523191503,Reddit/r/wallstreetbets,value_ape,"Loaded up on $AAPL shares today, undervalued relative to sector peers.",335,92,1.0,0.5305,6.0591,0.5343,3.2371,1.7175

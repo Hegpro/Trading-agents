@@ -1,0 +1,78 @@
+{
+  "ticker": "AAPL",
+  "evaluation_date": "2025-06-30",
+  "timestamp_utc": "2026-12-10T04:45:48.271994+00:00",
+  "deliberation_rounds_K_risk": 2,
+  "proposal": {
+    "action": "BUY",
+    "quantity_Q_target": 48,
+    "limit_price": 205.17,
+    "order_notional": 9848.16,
+    "pct_of_equity": 9.85,
+    "atr_pct": 2.18,
+    "risk_reward_ratio": 1.75,
+    "total_equity": 100000.0
+  },
+  "risk_context": {
+    "portfolio_drawdown": 0.101,
+    "sector_exposure_pct": 15.7,
+    "liquidity_tier": "High (Tier-1 Large Cap)"
+  },
+  "consensus_gamma": 0.807,
+  "recommended_quantity": 38,
+  "recommended_notional": 7796.46,
+  "risk_verdict": "APPROVE_FULL_OR_NEAR_FULL",
+  "round_gammas": [
+    {
+      "round": 1,
+      "aggressive_gamma": 0.998,
+      "conservative_gamma": 0.645,
+      "neutral_consensus_gamma": 0.804
+    },
+    {
+      "round": 2,
+      "aggressive_gamma": 0.987,
+      "conservative_gamma": 0.659,
+      "neutral_consensus_gamma": 0.807
+    }
+  ],
+  "deliberation_transcript": [
+    {
+      "round": 1,
+      "persona": "AggressiveRiskAnalyst",
+      "proposed_gamma": 0.998,
+      "argument": "[Round 1 Aggressive] BUY 48 sh of AAPL (9.8% equity) offers a 1:1.75 R:R bracket. Under-sizing alpha erodes portfolio Sharpe; recommend gamma=1.00."
+    },
+    {
+      "round": 1,
+      "persona": "ConservativeRiskAnalyst",
+      "proposed_gamma": 0.645,
+      "argument": "[Round 1 Conservative] Flagging active drawdown (10.1%). Full notional ($9,848.16) risks compounding drawdown if stop-loss gaps; cap sizing at gamma=0.65."
+    },
+    {
+      "round": 1,
+      "persona": "NeutralRiskAnalyst",
+      "proposed_gamma": 0.804,
+      "argument": "[Round 1 Neutral] Balancing upside capture (gamma=1.00) against tail-risk limits (gamma=0.65): optimal Sharpe-adjusted scaling multiplier is gamma=0.80."
+    },
+    {
+      "round": 2,
+      "persona": "AggressiveRiskAnalyst",
+      "proposed_gamma": 0.987,
+      "argument": "[Round 2 Aggressive] BUY 48 sh of AAPL (9.8% equity) offers a 1:1.75 R:R bracket. Under-sizing alpha erodes portfolio Sharpe; recommend gamma=0.99."
+    },
+    {
+      "round": 2,
+      "persona": "ConservativeRiskAnalyst",
+      "proposed_gamma": 0.659,
+      "argument": "[Round 2 Conservative] Flagging active drawdown (10.1%). Full notional ($9,848.16) risks compounding drawdown if stop-loss gaps; cap sizing at gamma=0.66."
+    },
+    {
+      "round": 2,
+      "persona": "NeutralRiskAnalyst",
+      "proposed_gamma": 0.807,
+      "argument": "[Round 2 Neutral] Balancing upside capture (gamma=0.99) against tail-risk limits (gamma=0.66): optimal Sharpe-adjusted scaling multiplier is gamma=0.81."
+    }
+  ],
+  "input_source": "loaded_from_AAPL_2025-06-30_trade_proposal.json"
+}

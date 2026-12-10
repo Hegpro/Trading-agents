@@ -1,0 +1,61 @@
+{
+  "ticker": "AAPL",
+  "sector": "Technology",
+  "evaluation_date": "2025-06-30",
+  "macro_regime": "Dovish (easing)",
+  "macro_metrics": {
+    "fed_funds": 4.33,
+    "fed_funds_change_6m": -0.3099999999999996,
+    "cpi_yoy": 2.3772651073680873,
+    "cpi_yoy_3m_ago": 2.8015834477613355,
+    "dgs10": 4.29,
+    "dgs10_change_3m": -0.08999999999999986,
+    "unemployment": 4.3,
+    "sahm_gap": 0.3333333333333335,
+    "real_gdp_growth_qoq_annualized": 0.1431117819876926,
+    "nominal_gdp_growth_yoy": 4.788590469184184,
+    "real_policy_rate": 1.9527348926319128
+  },
+  "regime_notes": [
+    "Fed policy: easing (Fed funds 4.33%, 6-month change -0.31 pp)",
+    "Inflation: CPI 2.4% year-on-year (moderate, falling)",
+    "10-year Treasury yield 4.29%, 3-month change -0.09 pp",
+    "Unemployment 4.3%, Sahm-rule gap 0.33 pp (no recession signal)",
+    "Real GDP growth +0.1% (annualised, latest quarter)",
+    "Real policy rate (Fed funds minus CPI) +1.95 pp"
+  ],
+  "news_window": [
+    "2025-06-23",
+    "2025-06-30"
+  ],
+  "articles_fetched": 10,
+  "articles_in_window": 0,
+  "impact": {
+    "macro_tilt": 1.0,
+    "sector_rate_factor": 1.0,
+    "company_tone": 0.0,
+    "sector_tone": 0.0,
+    "company_articles": 0,
+    "sector_articles": 0,
+    "headwind_articles": 0,
+    "tailwind_articles": 0,
+    "composite_score": 0.2
+  },
+  "overall_news_bias": "Mixed / Neutral",
+  "fred_modes": {
+    "FEDFUNDS": "csv",
+    "CPIAUCSL": "csv",
+    "GDP": "csv",
+    "UNRATE": "csv",
+    "DGS10": "csv",
+    "GDPC1": "csv"
+  },
+  "fred_latest_observation": {
+    "FEDFUNDS": "2025-05-01",
+    "CPIAUCSL": "2025-05-01",
+    "GDP": "2025-01-01",
+    "UNRATE": "2025-05-01",
+    "DGS10": "2025-06-27",
+    "GDPC1": "2025-01-01"
+  }
+}

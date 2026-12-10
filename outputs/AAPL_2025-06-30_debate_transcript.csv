@@ -1,0 +1,7 @@
+round,speaker,argument,round_score,cumulative_score
+1,BullishResearcher,"[Round 1 Opening Bull Case] For AAPL: Technical momentum supportive (MACD hist=0.842, RSI=50.01). Upside catalysts outweigh near-term noise.",0.65,2.75
+1,BearishResearcher,[Round 1 Bear Counter-Case] Challenging the Bull thesis on AAPL: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Downside asymmetry is being underpriced.,0.55,1.45
+2,BullishResearcher,[Round 2 Bull Rebuttal] Addressing the Bear's concern ('[Round 1 Bear Counter-Case] Challenging the Bull thesis on AAPL: ...'): Attractive valuation multiple (P/E=20.38). Institutional fundamentals and trend structure absorb this risk.,0.335,3.085
+2,BearishResearcher,[Round 2 Bear Rebuttal] Refuting Bull's Round 2 claim: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Historical risk premia show drawdowns accelerate when these red flags align.,0.255,1.705
+3,BullishResearcher,"[Round 3 Bull Rebuttal] Addressing the Bear's concern ('[Round 2 Bear Rebuttal] Refuting Bull's Round 2 claim: Macro head...'): Technical momentum supportive (MACD hist=0.842, RSI=50.01). Institutional fundamentals and trend structure absorb this risk.",0.277,3.362
+3,BearishResearcher,[Round 3 Bear Rebuttal] Refuting Bull's Round 3 claim: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Historical risk premia show drawdowns accelerate when these red flags align.,0.197,1.902

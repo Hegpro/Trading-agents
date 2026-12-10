@@ -1,0 +1,98 @@
+{
+  "ticker": "AAPL",
+  "evaluation_date": "2025-06-30",
+  "timestamp_utc": "2026-12-09T18:14:14.613040+00:00",
+  "debate_rounds_K": 3,
+  "conviction_rating": "Strong Buy",
+  "rating_scale": [
+    "Strong Sell",
+    "Sell",
+    "Neutral",
+    "Buy",
+    "Strong Buy"
+  ],
+  "net_evidence_score": 1.51,
+  "final_bull_score": 3.362,
+  "final_bear_score": 1.902,
+  "memory_adjustment": 0.05,
+  "retrieved_memories": [
+    {
+      "id": "MEM-002",
+      "regime": "Strong ROE + Positive MACD",
+      "lesson": "High ROE (>18%) paired with positive MACD histogram historically sustains multi-week trends.",
+      "weight_adjustment": 0.15
+    },
+    {
+      "id": "MEM-003",
+      "regime": "Hawkish Macro + Elevated Debt",
+      "lesson": "In tight rate regimes, prioritize balance-sheet liquidity (Current Ratio > 1.2) over retail hype.",
+      "weight_adjustment": -0.1
+    }
+  ],
+  "synthesized_thesis": "After 3 adversarial debate rounds on AAPL (as of 2025-06-30), the Research Manager assigns a 'Strong Buy' rating (Net Evidence Score: +1.510, Bull=3.36 vs. Bear=1.90, Memory Adj=+0.05). Primary upside driver: Technical momentum supportive (MACD hist=0.842, RSI=50.01). Key downside risk: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%).",
+  "round_progression": [
+    {
+      "round": 1,
+      "bull_score": 2.75,
+      "bear_score": 1.45,
+      "net_advantage": 1.3
+    },
+    {
+      "round": 2,
+      "bull_score": 3.085,
+      "bear_score": 1.705,
+      "net_advantage": 1.38
+    },
+    {
+      "round": 3,
+      "bull_score": 3.362,
+      "bear_score": 1.902,
+      "net_advantage": 1.46
+    }
+  ],
+  "debate_transcript": [
+    {
+      "round": 1,
+      "speaker": "BullishResearcher",
+      "argument": "[Round 1 Opening Bull Case] For AAPL: Technical momentum supportive (MACD hist=0.842, RSI=50.01). Upside catalysts outweigh near-term noise.",
+      "round_score": 0.65,
+      "cumulative_score": 2.75
+    },
+    {
+      "round": 1,
+      "speaker": "BearishResearcher",
+      "argument": "[Round 1 Bear Counter-Case] Challenging the Bull thesis on AAPL: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Downside asymmetry is being underpriced.",
+      "round_score": 0.55,
+      "cumulative_score": 1.45
+    },
+    {
+      "round": 2,
+      "speaker": "BullishResearcher",
+      "argument": "[Round 2 Bull Rebuttal] Addressing the Bear's concern ('[Round 1 Bear Counter-Case] Challenging the Bull thesis on AAPL: ...'): Attractive valuation multiple (P/E=20.38). Institutional fundamentals and trend structure absorb this risk.",
+      "round_score": 0.335,
+      "cumulative_score": 3.085
+    },
+    {
+      "round": 2,
+      "speaker": "BearishResearcher",
+      "argument": "[Round 2 Bear Rebuttal] Refuting Bull's Round 2 claim: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Historical risk premia show drawdowns accelerate when these red flags align.",
+      "round_score": 0.255,
+      "cumulative_score": 1.705
+    },
+    {
+      "round": 3,
+      "speaker": "BullishResearcher",
+      "argument": "[Round 3 Bull Rebuttal] Addressing the Bear's concern ('[Round 2 Bear Rebuttal] Refuting Bull's Round 2 claim: Macro head...'): Technical momentum supportive (MACD hist=0.842, RSI=50.01). Institutional fundamentals and trend structure absorb this risk.",
+      "round_score": 0.277,
+      "cumulative_score": 3.362
+    },
+    {
+      "round": 3,
+      "speaker": "BearishResearcher",
+      "argument": "[Round 3 Bear Rebuttal] Refuting Bull's Round 3 claim: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Historical risk premia show drawdowns accelerate when these red flags align.",
+      "round_score": 0.197,
+      "cumulative_score": 1.902
+    }
+  ],
+  "input_source": "standalone_pit_bundle"
+}

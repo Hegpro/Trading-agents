@@ -1,0 +1,58 @@
+{
+  "ticker": "AAPL",
+  "evaluation_date": "2025-06-30",
+  "C_score": "Strong Buy",
+  "T_consensus": "After 3 adversarial debate rounds on AAPL (as of 2025-06-30), the Research Manager assigns a 'Strong Buy' rating (Net Evidence Score: +1.510, Bull=3.36 vs. Bear=1.90, Memory Adj=+0.05). Primary upside driver: Technical momentum supportive (MACD hist=0.842, RSI=50.01). Key downside risk: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%).",
+  "portfolio": {
+    "available_cash": 100000.0,
+    "total_equity": 100000.0,
+    "current_holdings": 0.0
+  },
+  "atr14": 4.4737,
+  "multiples": {
+    "stop": 2.0,
+    "take": 3.5
+  },
+  "lessons_retrieved": [],
+  "data_sources": {
+    "price": "last close on or before D (2025-06-30)",
+    "atr14": "computed (Wilder, 14 bars)"
+  },
+  "O_prop": {
+    "action": "BUY",
+    "q_target": 48,
+    "price": 205.17,
+    "stop_loss": 196.2226,
+    "take_profit": 220.8279,
+    "weight_allocation": 0.1,
+    "order_value": 9848.16,
+    "risk_per_share": 8.9474,
+    "reward_risk": 1.75,
+    "rationale": "Strong Buy on AAPL. After 3 adversarial debate rounds on AAPL (as of 2025-06-30), the Research Manager assigns a 'Strong Buy' rating (Net Evidence Score: +1.510, Bull=3.36 vs. Bear=1.90, Memory Adj=+0.05). Primary upside driver: Technical momentum supportive (MACD hist=0.842, RSI=50.01). Key downside risk: Macro headwind: Hawkish / Tight regime (Fed Funds=5.14%). Target allocation 10.0% of equity = 48 shares; Cash allows 487 shares.",
+    "lesson_adjustments": [],
+    "notes": [
+      "Target allocation 10.0% of equity = 48 shares",
+      "Cash allows 487 shares"
+    ]
+  },
+  "order_proposal_O_prop": {
+    "action": "BUY",
+    "quantity_Q_target": 48,
+    "limit_price": 205.17,
+    "order_notional": 9848.16,
+    "pct_of_equity": 9.85,
+    "risk_reward_ratio": 1.75,
+    "stop_loss": 196.2226,
+    "take_profit": 220.8279
+  },
+  "price_grounding": {
+    "spot_price": 205.17,
+    "atr14": 4.4737,
+    "atr_pct": 2.18
+  },
+  "portfolio_state": {
+    "total_equity": 100000.0,
+    "available_cash": 100000.0,
+    "current_holdings": 0.0
+  }
+}

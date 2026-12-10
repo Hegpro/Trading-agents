@@ -1,0 +1,10 @@
+analyst,step,action,tool,status,seconds,detail
+fundamental,0,tool_call,run_fundamental_tool,error,0.48,tool returned no report:     from dotenv import load_dotenv ModuleNotFoundError: No module named 'dotenv'
+fundamental,1,tool_call,run_fundamental_tool,error,0.47,tool returned no report:     from dotenv import load_dotenv ModuleNotFoundError: No module named 'dotenv'
+fundamental,2,final_report,,failed,0.0,no report produced
+news,0,tool_call,run_macro_news_tool,ok,13.97,Need market data first
+news,1,final_report,,ok,0.0,Mixed / Neutral
+sentiment,0,tool_call,run_sentiment_tool,ok,3.97,Need market data first
+sentiment,1,final_report,,ok,0.0,P_score +0.28 (Bullish)
+technical,0,tool_call,run_technical_tool,ok,3.13,Need market data first
+technical,1,final_report,,ok,0.0,Neutral / Mixed
